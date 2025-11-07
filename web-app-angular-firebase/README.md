@@ -1,8 +1,8 @@
-\# WEB APP ANGULAR FIREBASE
+# WEB APP ANGULAR FIREBASE
 
 
 
-\## DESCRIPTION
+## DESCRIPTION
 
 
 
@@ -10,7 +10,7 @@ WEB APP ANGULAR FIREBASE PROMPT TEMPLATE WITH CLAUDE AI
 
 
 
-\## PROMPT 
+## PROMPT 
 
 
 
@@ -96,9 +96,7 @@ No readme do projeto, detalhe tudo o que foi feito e de forma que carreguem de u
 
 
 
-\## LICENSE
-
-
+## LICENSE
 
 GNU 3
 
